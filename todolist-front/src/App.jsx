@@ -140,6 +140,8 @@ function App() {
 
   return (
     <div className="container">
+        <a class="btn-sair" href="https://portfolio-erika-oliveira.vercel.app"
+        >Sair</a>
       <header>
         <h1>📝 Lista de Tarefas</h1>
         <p>Organize suas tarefas de forma simples e eficiente</p>
